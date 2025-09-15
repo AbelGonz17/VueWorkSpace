@@ -1,0 +1,62 @@
+body {
+  background: linear-gradient(135deg, #d4fc79, #96e6a1);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+}
+
+body.light {
+  background: linear-gradient(135deg, #d4fc79, #96e6a1);
+  color: #333;
+}
+
+body.dark {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: #eee;
+}
+
+body.light .container {
+  background: linear-gradient(145deg, #fefefe, #e0e0e0);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+body.dark .container {
+  background: linear-gradient(145deg, #3b3b3b, #2a2a2a);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+body.light .filtros button {
+  background: #4caf50;
+  color: white;
+}
+
+body.dark .filtros button {
+  background: #16a085;
+  color: white;
+}
+body.light input {
+  border: 2px solid #ccc;
+  background: white;
+  color: #333;
+}
+
+body.dark input {
+  border: 2px solid #555;
+  background: #555;
+  color: #eee;
+}
+
+body.dark .task-item span {
+  color: #080808; /* texto claro para tema oscuro */
+}
+
+body.dark .app-header p {
+  color: #080808;
+}
+
+body.dark .app-footer {
+  color: #080808;
+}
